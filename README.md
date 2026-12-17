@@ -1,4 +1,4 @@
-# Katla Cookie Consent — Google Tag Manager template
+# Katla Cookie Consent - Google Tag Manager template
 
 A Community Template for installing Katla from Google Tag Manager, with Google Consent Mode v2.
 
